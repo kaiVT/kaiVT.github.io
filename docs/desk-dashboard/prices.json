@@ -1,150 +1,150 @@
 {
-  "updated": "2026-12-07T21:35:54.808852-05:00",
+  "updated": "2026-12-08T08:41:54.723999-05:00",
   "source": "CNBC",
   "marketStatus": "PRE_MKT",
   "quotes": {
     "ASTS": {
       "price": 26.89,
-      "change": null,
-      "changePercent": null,
+      "change": -1.05,
+      "changePercent": -3.76,
       "previousClose": 26.89,
       "marketStatus": "PRE_MKT",
       "extended": {
-        "price": 27.25,
-        "change": 0.36,
-        "changePercent": 1.32
+        "price": 26.88,
+        "change": -0.01,
+        "changePercent": -0.04
       }
     },
     "APP": {
       "price": 389.04,
-      "change": null,
-      "changePercent": null,
+      "change": 1.55,
+      "changePercent": 0.4,
       "previousClose": 389.04,
       "marketStatus": "PRE_MKT",
       "extended": {
-        "price": 390.34,
-        "change": 1.3,
-        "changePercent": 0.33
+        "price": 393.35,
+        "change": 4.31,
+        "changePercent": 1.11
       }
     },
     "CRDO": {
       "price": 94.99,
-      "change": null,
-      "changePercent": null,
+      "change": -7.26,
+      "changePercent": -7.1,
       "previousClose": 94.99,
       "marketStatus": "PRE_MKT",
       "extended": {
-        "price": 97.5,
-        "change": 2.51,
-        "changePercent": 2.64
+        "price": 96.44,
+        "change": 1.45,
+        "changePercent": 1.53
       }
     },
     "SPY": {
       "price": 721.14,
-      "change": null,
-      "changePercent": null,
+      "change": -6.94,
+      "changePercent": -0.95,
       "previousClose": 721.14,
       "marketStatus": "PRE_MKT",
       "extended": {
-        "price": 722.08,
-        "change": 0.94,
-        "changePercent": 0.13
+        "price": 723.37,
+        "change": 2.23,
+        "changePercent": 0.31
       }
     },
     "TSLA": {
       "price": 368.12,
-      "change": null,
-      "changePercent": null,
+      "change": -42.53,
+      "changePercent": -10.36,
       "previousClose": 368.12,
       "marketStatus": "PRE_MKT",
       "extended": {
-        "price": 369.75,
-        "change": 1.63,
-        "changePercent": 0.44
+        "price": 363.07,
+        "change": -5.05,
+        "changePercent": -1.37
       }
     },
     "NCLD": {
       "price": 11.36,
-      "change": null,
-      "changePercent": null,
+      "change": -0.74,
+      "changePercent": -6.12,
       "previousClose": 11.36,
-      "marketStatus": "REG_MKT",
+      "marketStatus": "PRE_MKT",
       "extended": {
-        "price": 11.46,
-        "change": 0.1,
-        "changePercent": 0.87
+        "price": 11.66,
+        "change": 0.3,
+        "changePercent": 2.64
       }
     },
     "AVGO": {
       "price": 310.22,
-      "change": null,
-      "changePercent": null,
+      "change": -6.96,
+      "changePercent": -2.19,
       "previousClose": 310.22,
       "marketStatus": "PRE_MKT",
       "extended": {
-        "price": 313.1,
-        "change": 2.88,
-        "changePercent": 0.93
+        "price": 311.78,
+        "change": 1.56,
+        "changePercent": 0.5
       }
     },
     "VST": {
       "price": 129.21,
-      "change": null,
-      "changePercent": null,
+      "change": 0.16,
+      "changePercent": 0.12,
       "previousClose": 129.21,
       "marketStatus": "PRE_MKT",
       "extended": {
-        "price": 129.69,
-        "change": 0.48,
-        "changePercent": 0.37
+        "price": 129.5,
+        "change": 0.29,
+        "changePercent": 0.22
       }
     },
     "AAOI": {
       "price": 35.45,
-      "change": null,
-      "changePercent": null,
+      "change": -3.8,
+      "changePercent": -9.68,
       "previousClose": 35.45,
       "marketStatus": "PRE_MKT",
       "extended": {
-        "price": 36.75,
-        "change": 1.3,
-        "changePercent": 3.67
+        "price": 36.3,
+        "change": 0.85,
+        "changePercent": 2.4
       }
     },
     "CRCL": {
       "price": 45.57,
-      "change": null,
-      "changePercent": null,
+      "change": 0.87,
+      "changePercent": 1.95,
       "previousClose": 45.57,
       "marketStatus": "PRE_MKT",
       "extended": {
-        "price": 45.86,
-        "change": 0.29,
-        "changePercent": 0.64
+        "price": 45.91,
+        "change": 0.34,
+        "changePercent": 0.75
       }
     },
     "RKLB": {
       "price": 54.49,
-      "change": null,
-      "changePercent": null,
+      "change": -1.44,
+      "changePercent": -2.57,
       "previousClose": 54.49,
       "marketStatus": "PRE_MKT",
       "extended": {
-        "price": 55.28,
-        "change": 0.79,
-        "changePercent": 1.45
+        "price": 55.44,
+        "change": 0.95,
+        "changePercent": 1.74
       }
     },
     "DRAM": {
       "price": 39.56,
-      "change": null,
-      "changePercent": null,
+      "change": -2.67,
+      "changePercent": -6.32,
       "previousClose": 39.56,
       "marketStatus": "PRE_MKT",
       "extended": {
-        "price": 40.49,
-        "change": 0.93,
-        "changePercent": 2.35
+        "price": 40.45,
+        "change": 0.89,
+        "changePercent": 2.25
       }
     }
   }
