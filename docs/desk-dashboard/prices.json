@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-23T10:13:20.982645-05:00",
+  "updated": "2026-12-23T15:43:26.767733-05:00",
   "source": "CNBC",
   "marketStatus": "REG_MKT",
   "quotes": {
     "ASTS": {
-      "price": 29.52,
-      "change": -0.6,
-      "changePercent": -1.99,
+      "price": 28.69,
+      "change": -1.43,
+      "changePercent": -4.75,
       "previousClose": 30.12,
       "marketStatus": "REG_MKT",
       "extended": {
@@ -16,9 +16,9 @@
       }
     },
     "APP": {
-      "price": 492.74,
-      "change": -4.87,
-      "changePercent": -0.98,
+      "price": 493.87,
+      "change": -3.74,
+      "changePercent": -0.75,
       "previousClose": 497.6,
       "marketStatus": "REG_MKT",
       "extended": {
@@ -28,9 +28,9 @@
       }
     },
     "CRDO": {
-      "price": 93.74,
-      "change": 0.42,
-      "changePercent": 0.46,
+      "price": 95.79,
+      "change": 2.48,
+      "changePercent": 2.66,
       "previousClose": 93.31,
       "marketStatus": "REG_MKT",
       "extended": {
@@ -40,9 +40,9 @@
       }
     },
     "SPY": {
-      "price": 730.42,
-      "change": 1.72,
-      "changePercent": 0.24,
+      "price": 733.04,
+      "change": 4.34,
+      "changePercent": 0.6,
       "previousClose": 728.7,
       "marketStatus": "REG_MKT",
       "extended": {
@@ -52,33 +52,33 @@
       }
     },
     "TSLA": {
-      "price": 387.0,
-      "change": -5.16,
-      "changePercent": -1.32,
+      "price": 393.63,
+      "change": 1.47,
+      "changePercent": 0.37,
       "previousClose": 392.16,
       "marketStatus": "REG_MKT",
       "extended": {
-        "price": 391.77,
-        "change": -0.39,
-        "changePercent": -0.1
+        "price": 391.03,
+        "change": -1.13,
+        "changePercent": -0.29
       }
     },
     "NCLD": {
-      "price": 11.74,
-      "change": 0.07,
-      "changePercent": 0.6,
+      "price": 11.99,
+      "change": 0.32,
+      "changePercent": 2.75,
       "previousClose": 11.67,
       "marketStatus": "REG_MKT",
       "extended": {
-        "price": 11.54,
-        "change": -0.13,
-        "changePercent": -1.11
+        "price": 11.57,
+        "change": -0.1,
+        "changePercent": -0.86
       }
     },
     "AVGO": {
-      "price": 396.99,
-      "change": 8.05,
-      "changePercent": 2.07,
+      "price": 398.81,
+      "change": 9.87,
+      "changePercent": 2.54,
       "previousClose": 388.94,
       "marketStatus": "REG_MKT",
       "extended": {
@@ -88,9 +88,9 @@
       }
     },
     "VST": {
-      "price": 151.59,
-      "change": 3.37,
-      "changePercent": 2.27,
+      "price": 148.68,
+      "change": 0.46,
+      "changePercent": 0.31,
       "previousClose": 148.22,
       "marketStatus": "REG_MKT",
       "extended": {
@@ -100,9 +100,9 @@
       }
     },
     "AAOI": {
-      "price": 31.2,
-      "change": -0.45,
-      "changePercent": -1.42,
+      "price": 31.83,
+      "change": 0.18,
+      "changePercent": 0.55,
       "previousClose": 31.65,
       "marketStatus": "REG_MKT",
       "extended": {
@@ -112,9 +112,9 @@
       }
     },
     "CRCL": {
-      "price": 45.84,
-      "change": -0.76,
-      "changePercent": -1.62,
+      "price": 46.8,
+      "change": 0.21,
+      "changePercent": 0.45,
       "previousClose": 46.59,
       "marketStatus": "REG_MKT",
       "extended": {
@@ -124,9 +124,9 @@
       }
     },
     "RKLB": {
-      "price": 56.86,
-      "change": 0.62,
-      "changePercent": 1.1,
+      "price": 57.34,
+      "change": 1.1,
+      "changePercent": 1.96,
       "previousClose": 56.24,
       "marketStatus": "REG_MKT",
       "extended": {
@@ -136,15 +136,15 @@
       }
     },
     "DRAM": {
-      "price": 40.4,
-      "change": 0.15,
-      "changePercent": 0.37,
+      "price": 40.68,
+      "change": 0.43,
+      "changePercent": 1.06,
       "previousClose": 40.25,
       "marketStatus": "REG_MKT",
       "extended": {
-        "price": 39.94,
-        "change": -0.31,
-        "changePercent": -0.77
+        "price": 39.93,
+        "change": -0.32,
+        "changePercent": -0.8
       }
     }
   }
