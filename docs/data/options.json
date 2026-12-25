@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-24T23:48:18.941531+00:00",
-  "generated_at_et": "2026-12-24T18:48:18.941531-05:00",
+  "generated_at_utc": "2026-12-25T03:23:57.591520+00:00",
+  "generated_at_et": "2026-12-24T22:23:57.591520-05:00",
   "tickers": [
     "ZETA",
     "HROW"
@@ -11,8 +11,8 @@
   "rows": [],
   "errors": [
     {
-      "ticker": "HROW",
-      "error": "Yahoo blocked/failed for HROW"
+      "ticker": "ZETA",
+      "error": "Yahoo blocked/failed for ZETA"
     }
   ],
   "note": "Yahoo data is unofficial; GitHub Actions IPs may get rate-limited. Script keeps last good data."
